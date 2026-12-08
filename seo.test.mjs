@@ -7,9 +7,8 @@ const BASE_URL = 'https://chodkiewicza2.pl'
 const SITE = 'https://chodkiewicza2.pl'
 
 const APARTMENT = '/apartament-na-sprzedaz-sieradz'
-const UNIT = '/lokal-uzytkowy-do-wynajecia-sieradz'
 const LOCATION = '/osiedle-hetmanskie-sieradz'
-const SUBPAGES = [APARTMENT, UNIT, LOCATION]
+const SUBPAGES = [APARTMENT, LOCATION]
 
 /* Stub warstwy statycznej: czyta prawdziwe pliki z dysku, tak jak ASSETS. */
 const TYPES = { '.html': 'text/html', '.txt': 'text/plain; charset=utf-8' }
@@ -217,13 +216,19 @@ const money = n => String(n).replace(/\B(?=(\d{3})+$)/g, ' ')
 // Skróty do podstron
 for (const [from, to] of [
   ['/apartament?utm_source=ulotka', APARTMENT + '?utm_source=ulotka'],
-  ['/wynajem?utm_source=ulotka', UNIT + '?utm_source=ulotka'],
   ['/lokalizacja?utm_source=ulotka', LOCATION + '?utm_source=ulotka'],
   ['/Mieszkanie/?utm_source=ulotka', APARTMENT + '?utm_source=ulotka']
 ]) {
   const res = await hit(SITE + from)
   check('skrót ' + from + ': status', res.status, 301)
   check('skrót ' + from + ': cel', location(res), SITE + to)
+}
+
+// Lokal nr 1 wynajęty: dawna oferta najmu i jej skróty kończą na zestawieniu lokali
+for (const from of ['/lokal-uzytkowy-do-wynajecia-sieradz', '/lokal-uzytkowy-do-wynajecia-sieradz.html', '/wynajem', '/lokal']) {
+  const res = await hit(SITE + from + '?utm_source=ulotka')
+  check('wynajęty lokal ' + from + ': status', res.status, 301)
+  check('wynajęty lokal ' + from + ': cel', location(res), SITE + '/?utm_source=ulotka#lokale')
 }
 
 {
@@ -249,7 +254,7 @@ for (const [from, to] of [
   const locs = entries.map(entry => entry.match(/<loc>([^<]+)<\/loc>/)[1])
 
   check('sitemap: status', res.status, 200)
-  check('sitemap: liczba adresów', entries.length, 4)
+  check('sitemap: liczba adresów', entries.length, 3)
   check('sitemap: bez niezakodowanego &', /&(?!(amp|lt|gt|quot|apos);)/.test(body), false)
   check('sitemap: domknięte znaczniki', (body.match(/<url>/g) || []).length, (body.match(/<\/url>/g) || []).length)
 
@@ -356,8 +361,7 @@ const homeListing = suffix => typed(homeGraph, 'RealEstateListing').find(node =>
 const llms = squeeze(read('llms.txt'))
 
 for (const [path, suffix, unit] of [
-  [APARTMENT, '#apartament-nr-4', 'zł'],
-  [UNIT, '#lokal-nr-1', 'zł']
+  [APARTMENT, '#apartament-nr-4', 'zł']
 ]) {
   const label = path.slice(1)
   const html = read(fileFor(path))

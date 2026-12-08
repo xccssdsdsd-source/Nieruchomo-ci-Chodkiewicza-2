@@ -137,7 +137,7 @@ const googleHits = page => {
 }
 
 // 8. podstrony na waskim ekranie
-for (const path of ['/apartament-na-sprzedaz-sieradz.html', '/lokal-uzytkowy-do-wynajecia-sieradz.html', '/osiedle-hetmanskie-sieradz.html']) {
+for (const path of ['/apartament-na-sprzedaz-sieradz.html', '/osiedle-hetmanskie-sieradz.html']) {
   const ctx = await browser.newContext({ viewport: { width: 320, height: 640 } })
   const page = await ctx.newPage()
   await page.goto(base + path, { waitUntil: 'networkidle' })

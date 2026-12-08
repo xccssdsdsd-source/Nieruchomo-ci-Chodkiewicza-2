@@ -1,7 +1,7 @@
 # Nieruchomości Chodkiewicza 2 — Sieradz
 
 Strona ofertowa budynku mieszkalno-usługowego przy ul. Chodkiewicza 2
-w Sieradzu. Strona główna i trzy podstrony w czystym HTML, bez frameworka
+w Sieradzu. Strona główna i dwie podstrony w czystym HTML, bez frameworka
 i bez kroku budowania, wdrażane na Cloudflare jako Worker ze statycznymi
 zasobami.
 
@@ -11,7 +11,6 @@ zasobami.
 |-----------------------|----------------|
 | `index.html`          | Strona główna: treść, style i skrypt w jednym pliku |
 | `apartament-na-sprzedaz-sieradz.html` | Podstrona oferty sprzedaży apartamentu nr 4 |
-| `lokal-uzytkowy-do-wynajecia-sieradz.html` | Podstrona oferty najmu lokalu nr 1 |
 | `osiedle-hetmanskie-sieradz.html` | Podstrona lokalizacji i dojazdu |
 | `404.html`            | Strona błędu w tej samej szacie graficznej |
 | `worker.js`           | `robots.txt`, `sitemap.xml` (ze zdjęciami), przekierowania na adres kanoniczny, odbiór formularza, adresy bezwzględne i data aktualizacji |
@@ -40,7 +39,10 @@ Sekcje idą w jednej, ustalonej kolejności — od ogółu do konkretu:
 3. **Wszystkie lokale** (`#lokale`) — cztery lokale 01–04 ze statusem
    dostępności; dostępne są klikalne i prowadzą do swojej sekcji.
 4. **Apartament nr 4** (`#apartament`) — oferta sprzedaży, dane, rzut, galeria.
-5. **Lokal nr 1** (`#lokal`) — oferta najmu, dane, przykładowy podział, galeria.
+5. **Wsparcie najemcy** (`#wsparcie-najemcy`) — jak współpracujemy z najemcami.
+   Lokal nr 1 jest wynajęty od grudnia 2026 (Nowe Oblicze Kosmetologia
+   Profesjonalna), więc jego oferta i podstrona zniknęły; stare adresy
+   przekierowują na `#lokale`.
 6. **Pytania i odpowiedzi** (`#faq`) — wyłącznie pytania, na które odpowiedź
    wynika z treści powyżej.
 7. **Kontakt** (`#kontakt`) — telefon, e-mail, adres, formularz i mapa.
@@ -58,12 +60,11 @@ ofert, obsługują osobne adresy:
 | Adres | Fraza główna |
 |-------|--------------|
 | `/apartament-na-sprzedaz-sieradz` | mieszkanie na sprzedaż Sieradz |
-| `/lokal-uzytkowy-do-wynajecia-sieradz` | lokal użytkowy do wynajęcia Sieradz |
 | `/osiedle-hetmanskie-sieradz` | Osiedle Hetmańskie Sieradz |
 
 Każda ma własny tytuł, opis, adres kanoniczny, okruszki i dane strukturalne,
 a pytania na stronie mają ten sam tekst co blok `FAQPage`. Skróty takie jak
-`/apartament`, `/lokal` czy `/dojazd` przekierowują na te adresy (`SHORTCUTS`
+`/apartament` czy `/dojazd` przekierowują na te adresy (`SHORTCUTS`
 w `worker.js`). Obowiązuje ta sama zasada co na stronie głównej: tylko
 informacje faktycznie przekazane o budynku i lokalach.
 
