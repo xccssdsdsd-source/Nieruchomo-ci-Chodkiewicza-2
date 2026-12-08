@@ -2,8 +2,8 @@
 
 > Budynek mieszkalno-usługowy przy ul. Chodkiewicza 2, 98-200 Sieradz (Osiedle
 > Hetmańskie, skrzyżowanie ulic Chodkiewicza i Zagłoby). W budynku są cztery
-> lokale; dwa są obecnie dostępne: apartament nr 4 (105 m², na sprzedaż) i
-> lokal użytkowy nr 1 (86 m², do wynajęcia). Stan na: 22 listopada 2026.
+> lokale; obecnie dostępny jest jeden: apartament nr 4 (105 m², na sprzedaż).
+> Stan na: 8 grudnia 2026.
 > Współrzędne budynku: 51.57249, 18.71349. Pełne dane każdej oferty (parametry,
 > rzut, zdjęcia, pytania i odpowiedzi) są na jej osobnej stronie, podanej niżej.
 > Kontakt: tel. 503 444 134, e-mail robertsieradz@wp.pl. Prezentacje umawiane
@@ -12,20 +12,19 @@
 ## Oferty
 
 - [Apartament nr 4 — na sprzedaż, 105 m², 498 750 zł](https://chodkiewicza2.pl/apartament-na-sprzedaz-sieradz): salon z aneksem kuchennym 30,5 m², 3 sypialnie, garderoba, 2 łazienki, II piętro (poddasze), stan deweloperski, ogrzewanie podłogowe na gaz ziemny, bezczynszowa własność z udziałem w gruncie i częściach wspólnych.
-- [Lokal użytkowy nr 1 — do wynajęcia, 86 m², 2 800 zł/mc](https://chodkiewicza2.pl/lokal-uzytkowy-do-wynajecia-sieradz): parter, osobne wejście z ul. Zagłoby, sala główna z częścią socjalną i WC, możliwość wydzielenia dodatkowych pomieszczeń, dostępny od zaraz.
 - [Wszystkie lokale w budynku](https://chodkiewicza2.pl/#lokale): przegląd czterech lokali 01–04 ze statusem dostępności.
 
 ## Informacje
 
 - [O budynku i lokalizacji](https://chodkiewicza2.pl/#o-nas): Osiedle Hetmańskie w Sieradzu, sąsiedztwo zabudowy jednorodzinnej, blisko węzła Sieradz Południe i drogi ekspresowej S8.
 - [Lokalizacja i dojazd](https://chodkiewicza2.pl/osiedle-hetmanskie-sieradz): adres, skrzyżowanie ulic Chodkiewicza i Zagłoby, dojazd z S8 przez węzeł Sieradz Południe, parking, tabela czterech lokali ze statusem i ceną.
-- [Pytania i odpowiedzi](https://chodkiewicza2.pl/#faq): cena, czynsz, stan deweloperski, parking, media, dostosowanie lokalu pod działalność.
+- [Pytania i odpowiedzi](https://chodkiewicza2.pl/#faq): cena, stan deweloperski, parking, media, dostępność lokali.
 - [Kontakt i formularz zgłoszeniowy](https://chodkiewicza2.pl/#kontakt): telefon, e-mail, adres, mapa dojazdu.
 - [Polityka prywatności](https://chodkiewicza2.pl/#prywatnosc)
 
 ## Optional
 
-- [Lokal nr 2 i apartament nr 3 — niedostępne](https://chodkiewicza2.pl/#lokale): lokal użytkowy 52 m² wynajęty (studio jogi Serce Jogi), apartament 130 m² sprzedany.
+- [Lokale nr 1, nr 2 i apartament nr 3 — niedostępne](https://chodkiewicza2.pl/#lokale): lokal użytkowy 86 m² wynajęty (Nowe Oblicze Kosmetologia Profesjonalna), lokal użytkowy 52 m² wynajęty (studio jogi Serce Jogi), apartament 130 m² sprzedany.
 
 ## Najczęstsze pytania i odpowiedzi
 
@@ -34,48 +33,30 @@ O: 498 750 zł, czyli 4 750 zł za metr kwadratowy. Apartament nr 4 ma 105 m²
 i znajduje się na II piętrze. Jest to bezczynszowa własność z udziałem
 w nieruchomości gruntowej i częściach wspólnych.
 
-P: Ile wynosi czynsz najmu lokalu użytkowego 86 m²?
-O: 2 800 zł miesięcznie. Lokal nr 1 ma 86 m² na parterze, z osobnym wejściem
-od ul. Zagłoby, i jest dostępny od zaraz. Warunki dotyczące kaucji, mediów
-i okresu wypowiedzenia ustalane są przed podpisaniem umowy.
-
 P: Co oznacza stan deweloperski w tym apartamencie?
 O: Wykonane są tynki Knauf Diamant, wylewki z ogrzewaniem podłogowym,
 instalacje elektryczne i wodno-kanalizacyjne, okna KBE trzyszybowe oraz
 sufit ocieplony wełną Rockwool. Do wykonania pozostaje wykończenie: podłogi,
 malowanie, biały montaż, drzwi wewnętrzne i kuchnia.
 
-P: Czy lokal użytkowy można dostosować do konkretnej działalności?
-O: Tak. Przestrzeń 86 m² jest dziś w większości otwartą salą i można w niej
-wydzielić dodatkowe pomieszczenia. Zakres zmian ustalany jest wspólnie
-i zapisywany w umowie przed jej podpisaniem.
-
-P: Jaką działalność można prowadzić w lokalu nr 1?
-O: Usługową, biurową lub handlową — w zależności od aranżacji przestrzeni.
-W tym samym budynku, w lokalu nr 2, działa studio jogi.
-
 P: Czy przy budynku są miejsca parkingowe?
-O: Tak, miejsca parkingowe przy budynku, dostępne dla najemcy
-i jego klientów. Dojście od parkingu do wejścia jest utwardzone kostką brukową.
-
-P: Czy można umieścić szyld lub okleić witrynę?
-O: Tak. Elewacja od strony ulicy jest dobrze widoczna z drogi i daje duże
-możliwości oznakowania działalności.
+O: Tak, przy budynku są prywatne miejsca parkingowe. Dojście od parkingu
+do wejść jest utwardzone kostką brukową.
 
 P: Jakie media i ogrzewanie są w budynku?
-O: W obu wolnych lokalach ogrzewanie podłogowe zasilane gazem ziemnym, woda,
-kanalizacja i energia elektryczna. Lokal użytkowy ma internet światłowodowy,
-w apartamencie istnieje możliwość podłączenia światłowodu.
+O: W apartamencie jest ogrzewanie podłogowe zasilane gazem ziemnym, woda,
+kanalizacja i energia elektryczna oraz możliwość podłączenia światłowodu.
 
 P: Czy zdjęcia wnętrz apartamentu pokazują stan faktyczny?
 O: Nie. Zdjęcia wnętrz apartamentu to wizualizacja możliwej aranżacji i mają
 charakter wyłącznie poglądowy — lokal sprzedawany jest w stanie deweloperskim.
-Zdjęcia lokalu użytkowego, budynku i otoczenia przedstawiają stan rzeczywisty.
+Zdjęcia budynku i otoczenia przedstawiają stan rzeczywisty.
 
 P: Czy pozostałe lokale w budynku są jeszcze wolne?
-O: Nie. Z czterech lokali dostępne są dwa: apartament nr 4 (105 m², sprzedaż)
-i lokal użytkowy nr 1 (86 m², wynajem). Lokal nr 2 o powierzchni 52 m² jest
-wynajęty, a apartament nr 3 o powierzchni 130 m² został sprzedany.
+O: Nie. Z czterech lokali dostępny jest jeden: apartament nr 4 (105 m²,
+sprzedaż). Lokal użytkowy nr 1 o powierzchni 86 m² wynajmuje Nowe Oblicze Kosmetologia Profesjonalna,
+lokal nr 2 o powierzchni 52 m² jest wynajęty, a apartament nr 3
+o powierzchni 130 m² został sprzedany.
 
 P: Jak umówić obejrzenie lokalu?
 O: Telefonicznie pod numerem 503 444 134, przez formularz na stronie albo
